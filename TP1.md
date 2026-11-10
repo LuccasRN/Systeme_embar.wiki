@@ -47,4 +47,4 @@ Nous avons suivi le tutoriel [[Random Nerd Tutorials](https://randomnerdtutorial
 
 ## 5. Résultat
 
-L'adresse MAC de notre ESP32 s'affiche dans le moniteur série : c8:f0:9e:e1:50:e8
+L'adresse MAC de notre ESP32 s'affiche dans le moniteur série : c8:f0:9e:e1:50:e8, ec:62:60:65:b9:e8
